@@ -42,3 +42,4 @@ id_ed25519*
 *.key
 # Documentos personales del archivo del bot
 documentos_bot/
+.gmail_docs_estado.json
